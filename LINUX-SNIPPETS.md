@@ -9,3 +9,10 @@ jar tf jar_file_name.jar
 ``` bash
 jar xvf war_file_name.war WEB-INF/web.xml
 ```
+
+
+#### Check available interface in TCPDUMPS
+```` bash
+tcpdump -D
+````
+
